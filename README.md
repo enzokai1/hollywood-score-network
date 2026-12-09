@@ -2,6 +2,8 @@
 
 Quem conecta os bastidores da música de Hollywood? Este projeto em Python analisa as parcerias entre produtores e compositores de 1964 a 1976. Cada vértice representa um profissional e cada aresta liga duas pessoas que trabalharam juntas.
 
+Na base analisada, **102 profissionais formam 192 parcerias distintas**. O profissional de ID 63 lidera o ranking de grau, com 19 parceiros diretos.
+
 ![Rede de parcerias entre produtores e compositores de Hollywood](grafo_profissionais.png)
 
 ## Três perguntas sobre a rede
